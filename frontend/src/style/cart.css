@@ -1,0 +1,26 @@
+
+
+/* Empty cart styling */
+.empty-cart {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.empty-cart h2 {
+  color: #90caf9;
+  margin-top: 1rem;
+}
+
+.empty-cart p {
+  color: #aaa;
+  margin-top: 0.5rem;
+}
+
+.empty-cart .purchase-btn {
+  background-color: #43a047;
+  margin-top: 1.5rem;
+}
+
+.empty-cart .purchase-btn:hover {
+  background-color: #388e3c;
+}

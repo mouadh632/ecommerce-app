@@ -1,0 +1,137 @@
+/* src/style/navbar.css */
+.navbar {
+  background: rgba(20, 20, 20, 0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #f5f5f5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-buttons,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-btn {
+  background: transparent;
+  border: none;
+  color: #f0f0f0;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.logout-btn {
+  background: #e53935;
+  color: #fff;
+  font-weight: bold;
+}
+
+.logout-btn:hover {
+  background: #d32f2f;
+}
+
+.cart-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: #f5f5f5;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cart-btn:hover {
+  color: #ffffff;
+}
+
+.cart-count {
+  background-color: #ff4081;
+  color: white;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 50%;
+  margin-left: 4px;
+}
+
+.notif-bell-wrapper {
+  position: relative;
+}
+
+.notif-bell-btn {
+  color: #f5f5f5;
+}
+
+.notif-bell-btn:hover {
+  color: #ffffff;
+}
+
+/* Notification dropdown */
+.notif-dropdown {
+  position: absolute;
+  right: 0;
+  top: 36px;
+  background: rgba(30, 30, 30, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+  min-width: 260px;
+  max-height: 400px;
+  overflow-y: auto;
+  z-index: 2000;
+}
+
+.notif-dropdown::-webkit-scrollbar {
+  width: 6px;
+}
+.notif-dropdown::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+
+.notif-dropdown > div {
+  padding: 0.7rem 1rem;
+}
+
+.notif-dropdown > div:first-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-weight: 600;
+  color: #64b5f6;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.notif-dropdown > div:not(:first-child) {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  color: #ddd;
+  background: transparent;
+}
+
+.notif-dropdown > div.unread {
+  background: rgba(100, 181, 246, 0.1);
+  color: #90caf9;
+}
+
+.notif-dropdown > div > div {
+  font-size: 0.75rem;
+  color: #999;
+  margin-top: 2px;
+}
+
+body {
+  background: #18191c;
+}
